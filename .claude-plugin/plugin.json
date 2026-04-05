@@ -1,0 +1,23 @@
+{
+  "name": "interdeploy",
+  "version": "0.1.0",
+  "description": "Deploy monitoring and auto-fix — watches Vercel deployments after push, diagnoses build failures from logs, fixes code, and re-pushes until the deploy succeeds.",
+  "author": {
+    "name": "MK",
+    "email": "mistakeknot@vibeguider.org"
+  },
+  "repository": "https://github.com/mistakeknot/interdeploy",
+  "license": "MIT",
+  "keywords": [
+    "vercel",
+    "deploy",
+    "ci",
+    "auto-fix",
+    "build-errors",
+    "monitoring"
+  ],
+  "skills": [
+    "./skills/deploy-watch"
+  ],
+  "hooks": "./hooks/hooks.json"
+}
