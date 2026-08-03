@@ -1,0 +1,28 @@
+{
+  "name": "interdeploy",
+  "version": "0.1.0",
+  "description": "Deploy monitoring and auto-fix — watches Vercel deployments after push, diagnoses build failures from logs, fixes code, and re-pushes until the deploy succeeds.",
+  "license": "MIT",
+  "keywords": [
+    "vercel",
+    "deploy",
+    "ci",
+    "auto-fix",
+    "build-errors",
+    "monitoring"
+  ],
+  "author": "MK",
+  "interface": {
+    "displayName": "interdeploy",
+    "shortDescription": "Deploy monitoring and auto-fix — watches Vercel deployments after push, diagnoses build failures from logs, fixes cod..."
+  },
+  "skills": "./skills/",
+  "hooks": [
+    {
+      "event": "PostToolUse",
+      "matcher": "Bash",
+      "command": "${KIMI_PLUGIN_ROOT}/hooks/post-push-remind.sh",
+      "timeout": 10
+    }
+  ]
+}
